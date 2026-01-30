@@ -1,24 +1,19 @@
-# Kierros 1 — Kvanttilaskennan lukiokurssi 2024
+# Kierros 1 — Kvanttilaskennan lukiokurssi 2026
 
-Kierroksen 1 tehtävien palautus viimeistään KE 28.2.2024.
+Kierroksen 1 tehtävien palautus viimeistään MA 23.2.2026.
 
-## Työkirja
+## Jupyter Työkirja
 
 Älä lataa Jupyter notebook-työkirjaa suoraan, koska sen mukana ei tule ulkoisia resursseja, kuten kuvia.
 
-Lataa sen sijaan koko git-repositorio zip-tiedostona klikkaamalla [`Download ZIP`](https://github.com/otaniemenlukio/kvanttilaskenta2024-kierros1/archive/refs/heads/main.zip).
+Lataa sen sijaan koko git-repositorio zip-tiedostona klikkaamalla [`Download ZIP`](https://github.com/otaniemenlukio/kvanttilaskenta2026-kierros1/archive/refs/heads/main.zip).
 
 > Linkki on sama kuin GitHubissa `Code` > `Download ZIP`
 
 ## Tehtävien palautus
 
-Palauta muokattu `kierros1_kvanttilaskenta2024.ipynb` [Google Formsiin](https://forms.gle/uejY3LGgbh7SSyL1A) viimeistään 1.3.2024 klo 16:15.
+Palauta ratkaisemasi tehtävät (`kierros1_tehtävät.ipynb`) [Google Formsiin](https://forms.gle/mzG2A698DKeR9QPY7) 30.3.2026 klo 15:00 mennessä.
 
 ## Mallivastaukset
 
-Mallivastaukset julkaistaan tänne KE 14.2.2024.
-
-## Materiaalit
-
-- Luentotallennus TODO
-- TODO materiaalia
+Mallivastaukset julkaistaan tänne TI 24.2.2026.
